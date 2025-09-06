@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Navoiy viloyatidagi eng zamonaviy va yagona turar joy portfoliosi">
+    <title>Navoiy Turar Joy Portfoliosi</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #9effe6, #c6fff3);
+            color: #222;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            padding: 40px 10px;
+        }
+
+        .card {
+            background: #fff;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            border-radius: 25px;
+            max-width: 900px;
+            overflow: hidden;
+            transition: all 0.3s ease-in-out;
+            border: 3px solid #00c4b4;
+        }
+
+        .card:hover {
+            transform: scale(1.02);
+            box-shadow: 0 20px 50px rgba(0,0,0,0.4);
+        }
+
+        .card img {
+            width: 100%;
+            height: auto;
+            border-bottom: 3px solid #00c4b4;
+        }
+
+        .info {
+            padding: 25px;
+            text-align: left;
+            background: linear-gradient(145deg, #e0fff8, #f8fffe);
+        }
+
+        .info h1 {
+            font-size: 28px;
+            color: #00796b;
+            margin-bottom: 10px;
+        }
+
+        .info h2 {
+            font-size: 22px;
+            color: #00695c;
+            margin: 10px 0;
+        }
+
+        .info p {
+            font-size: 18px;
+            margin: 5px 0;
+        }
+
+        .highlight {
+            font-weight: bold;
+            color: #000;
+            font-size: 19px;
+        }
+
+        .footer {
+            margin-top: 20px;
+            text-align: center;
+            font-size: 15px;
+            color: #555;
+        }
+
+        @media (max-width: 768px) {
+            .card {
+                max-width: 95%;
+            }
+
+            .info h1 {
+                font-size: 24px;
+            }
+
+            .info h2 {
+                font-size: 20px;
+            }
+
+            .info p {
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <img src="https://www.tourstouzbekistan.com/uploads/2021%20photos/Bukhara/navoi_city_Uzbekistan_anurtour.jpg" alt="Navoiy Viloyati">
+        <div class="info">
+            <h1>Navoiy Viloyati</h1>
+            <h2>Narpay MFY mahallasi</h2>
+            <p><span class="highlight">Ko'chaning nomi:</span> Adolat Ko'chasi</p>
+            <p><span class="highlight">Uy raqami:</span> 56-uy</p>
+        </div>
+    </div>
+
+    <div class="footer">
+        © 2025 | Normuhammadov Avzbek 
+    </div>
+
+</body>
+</html>
